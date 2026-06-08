@@ -5,8 +5,8 @@
   "orientation": "any",
   "theme_color": "#0B0F14",
   "background_color": "#0B0F14",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "/Crypto-Tax/",
+  "scope": "/Crypto-Tax/",
   "description": "Galaxy Z Fold 6 home screen setup guide",
   "icons": [
     {
